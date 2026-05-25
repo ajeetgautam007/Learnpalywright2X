@@ -1,0 +1,12 @@
+let bug_severity=9;
+
+if(bug_severity>=1 && bug_severity<=3){
+    console.log("low severity");
+}
+else if(bug_severity>=4 && bug_severity<=6){
+    console.log("medium severity");
+}else if(bug_severity>=7 && bug_severity<=8){
+    console.log("high severity");
+ } else if(bug_severity>=9 && bug_severity<=10){
+    console.log("critical  severity");
+}           

@@ -1,0 +1,10 @@
+
+let x=10;
+let y=20;
+let max=x>y ? x:y;
+
+console.log("maximum no "+max); //20
+
+let min=x<y ? x:y;
+
+console.log("minimum no "+  min); //10          

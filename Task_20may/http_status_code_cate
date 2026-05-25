@@ -1,0 +1,17 @@
+let code =200;
+
+if(code>=200 && code<300){
+    console.log("success");
+}
+else if(code>=300 && code<400){
+    console.log("redirection");
+}
+else if(code>=400 && code<500){
+    console.log("client error");
+}
+else if(code>=500 && code<600){
+    console.log("server error");
+}
+else{
+    console.log("unknown code");
+}       

@@ -1,0 +1,11 @@
+let x=10;
+
+let y=20;
+
+let z=30;
+
+let max=x>y && x>z ? x : y>z ? y : z;
+
+console.log("maximum no "+max); //30                
+
+

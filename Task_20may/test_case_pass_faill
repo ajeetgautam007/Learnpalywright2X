@@ -1,0 +1,5 @@
+let expected="login successful";
+let actual="login successful";
+let output=expected==actual ? "test case pass":"test case fail";
+console.log(output); //test case pass       
+

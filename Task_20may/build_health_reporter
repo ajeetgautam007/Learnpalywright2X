@@ -1,0 +1,12 @@
+let bulid="100%";
+console.log(bulid); //100%      
+if(bulid=="100%"){
+    console.log("build is green");
+
+} else if(bulid>=90 && bulid<100){
+    console.log("build is stable");
+}else if(bulid>=70 && bulid<90){
+    console.log("build is unstable");
+}   else{
+    
+}
