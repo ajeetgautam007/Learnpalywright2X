@@ -1,0 +1,13 @@
+let x=60;
+let y=60;
+let z=70;
+
+if(x==y && y==z){
+    console.log("equilateral triangle");
+}
+else if(x==y || y==z || z==x){
+    console.log("isosceles triangle");
+}
+else{
+    console.log("scalene triangle");
+}   
