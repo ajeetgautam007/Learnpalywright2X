@@ -1,0 +1,11 @@
+let browser={"chrome":"google","edge":"microsoft","firefox":"mozilla"};
+
+console.log(browser.chrome); //google
+console.log(browser.edge); //microsoft
+console.log(browser.firefox); //mozilla
+
+browser.chrome="chrome";
+console.log(browser.chrome); //chrome
+
+console.log(Object.keys(browser)); //['chrome', 'edge', 'firefox']
+console.log(Object.values(browser)); //['chrome', 'microsoft', 'mozilla']               

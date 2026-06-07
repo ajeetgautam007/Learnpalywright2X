@@ -9,3 +9,5 @@ let max=x>y && x>z ? x : y>z ? y : z;
 console.log("maximum no "+max); //30                
 
 
+let min=x<y && x<z ? x : y<z ? y : z;   
+console.log("minimum no "+  min); //10              S
